@@ -3,7 +3,7 @@ Below is the quick reference for all function this library has.
 ### String functions
 
 ```javascript
-str.htmlspecialchars()                      // Convert special characters to HTML entities
+str.htmlspecialchars()            // Convert special characters to HTML entities
 ```
 
 ### Array functions
