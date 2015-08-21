@@ -3,9 +3,18 @@ Below is the quick reference for all function this library has.
 ### String functions
 
 ```javascript
+
+str.lcfirst                       // Convert first letter to lower case of a string
+str.ucfirst                       // Convert first letter to upper case of a string
+str.strpad                        // Pad a string with the characters that are given as arguments
+str.repeat                        // Repeats a specific string till 'len' number of times
+str.ucwords                       // Upper case first letter of the word.
 str.htmlspecialchars()            // Convert special characters to HTML entities
-str.lcfirst()                     // Convert first letter of string into lower case
-str.ucwords()                     // Upper case first letter of the word.
+str.html_entities_decode          // Converts html entities to characters
+str.reverse                       // Reverse the string
+str.rtrim                         // Trims specified character from the end of th string, by default removes space
+str.ltrim                         // Trims specified character from the beginning of the string, by default removes space
+
 ```
 
 ### Array functions
