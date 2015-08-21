@@ -4,6 +4,7 @@ Below is the quick reference for all function this library has.
 
 ```javascript
 str.htmlspecialchars()            // Convert special characters to HTML entities
+str.lcfirst()                     // Convert first letter of string into lower case
 ```
 
 ### Array functions
