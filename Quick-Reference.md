@@ -6,7 +6,7 @@ Below is the quick reference for all function this library has.
 
 str.lcfirst                       // Convert first letter to lower case of a string
 str.ucfirst                       // Convert first letter to upper case of a string
-str.strpad                        // Pad a string with the characters that are given as arguments
+str.pad                        // Pad a string with the characters that are given as arguments
 str.repeat                        // Repeats a specific string till 'len' number of times
 str.ucwords                       // Upper case first letter of the word.
 str.htmlspecialchars()            // Convert special characters to HTML entities
