@@ -26,4 +26,6 @@ arr.has_duplicates()              // Returns True/False if array has duplicate e
 arr.has_duplicates_assoc('phone') // Returns True/False if associative array has duplicate element based on key provided
 arr.duplicates()                  // Returns object containing duplicate elements with their occurrences
 arr.duplicates_assoc('phone')     // Returns object same as above but for associative array
+arr.shuffle()                     // Returns shuffled string
+arr.nl2br()                       // Returns string with '<br />' or '<br>' inserted before all newlines (\r\n, \n\r, \n and \r).
 ```
