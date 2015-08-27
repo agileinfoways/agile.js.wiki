@@ -15,7 +15,7 @@ str.html_entities_decode()            // Converts html entities to characters
 str.reverse('c')                      // Reverse the string
 str.rtrim('c')                        // Trims specified character from the end of th string, by default removes space
 str.ltrim()                           // Trims specified character from the beginning of the string, by default removes space
-str.strstr('needle',bool)           //Returns string after the given string if bool is false else returns string before the given string.
+str.strstr('needle',bool)             //Returns string after the given string if bool is false else returns string before the given string.
 ```
 
 ### Array functions
