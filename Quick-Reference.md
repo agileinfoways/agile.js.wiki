@@ -22,8 +22,6 @@ str.shuffle()                         // Returns shuffled string
 str.nl2br()                           // Returns string with '<br />' or '<br>' inserted before all newlines 
 str.substr_replace('StrReplace', 0 , 12)  // Replaces a part of a string with another string.
 (\r\n, \n\r, \n and \r).
-
-
 ```
 
 ### Array functions
