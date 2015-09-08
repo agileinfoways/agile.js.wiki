@@ -34,5 +34,5 @@ arr.duplicates()                  // Returns object containing duplicate element
 arr.duplicates_assoc('phone')     // Returns object same as above but for associative array
 arr.indexOfAssoc('value', 'key')  // Find first index of a value based on key for associative array
 arr.lastIndexOfAssoc('value','key')  // Find last index of a value based on key for associative array
-(\r\n, \n\r, \n and \r).
+
 ```
