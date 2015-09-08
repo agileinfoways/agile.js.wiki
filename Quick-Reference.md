@@ -7,7 +7,7 @@ Below is the quick reference for all function this library has.
 str.chr(065)                          // Returns a character from the specified ASCII value.
 str.lcfirst()                         // Convert first letter to lower case of a string
 str.ucfirst()                         // Convert first letter to upper case of a string
-str.cmp('secondStr')                  // Compare two strings
+str.cmp('secondStr')                  // Compares two strings
 str.pad('PadString', 2, 'RIGHT')      // Pad a string with the characters that are given as arguments
 str.repeat(5)                         // Repeats a specific string till 'len' number of times
 str.ucwords()                         // Upper case first letter of the word.
