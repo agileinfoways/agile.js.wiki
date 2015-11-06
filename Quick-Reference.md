@@ -2,8 +2,10 @@ Below is the quick reference for all function this library has.
 
 ### Utility functions
 
+```javascript
 randFromRangeArb(min, max)            // Returns a random number between min (inclusive) and max (exclusive)
 randFromRange(min, max)               // Returns a random integer between min (inclusive) and max (inclusive)
+```
 
 ### String functions
 
